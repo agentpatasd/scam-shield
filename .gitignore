@@ -1,0 +1,36 @@
+# Runtime data the app generates - personal to whoever runs it, never commit.
+# (Includes Trusted Users entries, which contain IP addresses someone has
+# explicitly allowlisted, and evidence screenshots, which may capture
+# whatever was on screen at detection time.)
+scam_shield_config.json
+scam_shield_log.txt
+scam_shield_evidence/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyInstaller build output (windows/build_exe.py)
+build/
+dist/
+dist_release/
+*.spec
+scam_shield_icon.ico
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
